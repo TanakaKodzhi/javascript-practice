@@ -3,7 +3,6 @@
 // РЕЖИМ НОДЫ: Run Once for All Items
 // ВХОД: Единый payload с объектами транзакций и настроек через $input.all()
 // ВЫХОД: Один элемент [{ json: { cleanTransactions, summary, activeModules } }]
-// ============================================================================
 
 const items = $input.all();
 
