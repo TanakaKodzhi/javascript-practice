@@ -9,6 +9,7 @@
 * **[03-all-items-catalog-chaining.js](03-all-items-catalog-chaining.js) - конвейерная фильтрация каталога по наличию/цене и расчёт итоговой стоимости со скидкой через chaining `.filter().map()` (режим *Run Once for All Items*).**
 * **[04-all-items-reduce-aggregator.js](04-all-items-reduce-aggregator.js) - агрегация массива данных в единый сводный отчёт за один проход через `$input.all()` и `.reduce()` с проверками `if` и сбором ошибок через `.push()` (режим *Run Once for All Items*).**
 * **[05-all-items-object-entries-pipeline.js](05-all-items-object-entries-pipeline.js) - полный пайплайн обработки словаря транзакций (`Object.entries` -> `.filter()` -> `.map()`), расчёт агрегированной сводки (`summary`) и фильтрация конфига через `Object.fromEntries()` (режим *Run Once for All Items*).**
+* **[06-all-items-mutations-and-sort.js](06-all-items-mutations-and-sort.js) - пакетная обработка словаря заказов: фильтрация оплаченных, сортировка по убыванию суммы без мутаций (`.sort()` + `.slice()`), добавление флага `vip: true` к топ-1 заказу, расчёт `totalRevenue` и контроль целостности исходника через `JSON.stringify()` (режим *Run Once for All Items*).**
 ---
 
 ## Памятка по режиму `Run Once for Each Item`
